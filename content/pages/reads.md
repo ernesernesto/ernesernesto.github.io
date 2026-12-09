@@ -7,6 +7,7 @@ This page list a collection of [rss feeds from other dev]({{< relref "reads.md#o
 ## Other Dev RSS's
 Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is updated automatically everyday with github workflows
 
+- [Graphics Programming weekly - Issue 466 - December 6th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 465 - November 30th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-465/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 464 - November 23rd, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-464/) -- https://www.jendrikillner.com/
 - [Showing Git changes in Visual Studio with a CMake solution.](http://www.forwardscattering.org/post/77) -- http://www.forwardscattering.org/
