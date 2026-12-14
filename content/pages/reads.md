@@ -9,6 +9,7 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 
 - [Graphics Programming weekly - Issue 466 - December 6th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 465 - November 30th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-465/) -- https://www.jendrikillner.com/
+- [Arkheron](https://www.tobias-franke.eu/publications/bonfire26arkheron/index.html) -- https://www.tobias-franke.eu/
 - [Graphics Programming weekly - Issue 464 - November 23rd, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-464/) -- https://www.jendrikillner.com/
 - [Showing Git changes in Visual Studio with a CMake solution.](http://www.forwardscattering.org/post/77) -- http://www.forwardscattering.org/
 - [3 New Tools: The Steam Queue, A Steam Page Checker, and how to make A Steam Page](https://howtomarketagame.com/2026/11/19/3-new-steam-tools/?utm_source=rss&utm_medium=rss&utm_campaign=3-new-steam-tools) -- https://howtomarketagame.com
@@ -33,15 +34,12 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 - [Graphics Programming weekly - Issue 458 - October 11th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-458/) -- https://www.jendrikillner.com/
 - [Why The AI Determinism Argument Annoys Me](https://blog.demofox.org/2026/10/07/why-the-ai-determinism-argument-annoys-me/) -- https://blog.demofox.org
 - [A Spatio-Temporal Acceleration Framework for Order-Independent Transparency](https://www.tobias-franke.eu/publications/tsopouridis26stafoit/index.html) -- https://www.tobias-franke.eu/
-- [Unroll a loop, make shader 10x faster](https://aras-p.info/blog/2026/10/05/Unroll-a-loop-make-shader-10x-faster/) -- https://aras-p.info/
 - [What I Learned Building an AI Software Factory](https://codecapsule.com/2026/10/04/what-i-learned-building-an-ai-software-factory/) -- https://codecapsule.com
 - [The Double Headed Stack Allocator](https://blog.demofox.org/2026/10/03/the-double-headed-stack-allocator/) -- https://blog.demofox.org
-- [Fast blur with animated radius](https://aras-p.info/blog/2026/10/01/Fast-blur-with-animated-radius/) -- https://aras-p.info/
 - [Graphics Programming weekly - Issue 457 - September 27th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-457/) -- https://www.jendrikillner.com/
 - [If we do not stop to help each other, what do we become?](https://blog.codinghorror.com/if-we-do-not-stop-to-help-each-other-what-do-we-become/) -- https://blog.codinghorror.com/
 - [Graphics Programming weekly - Issue 456 - September 20th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-456/) -- https://www.jendrikillner.com/
 - [There's no point at which turning your brain off will work](https://danluu.com/brain-off/) -- https://danluu.com/atom/index.xml
-- [Signed, Tob](https://www.tobias-franke.eu/log/2026/09/15/signed-tob.html) -- https://www.tobias-franke.eu/
 
 ## Talks
 Curation of talks that I've collected for years which I found useful and worth to watch in no particular order. 
