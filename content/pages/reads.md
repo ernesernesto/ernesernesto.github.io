@@ -7,6 +7,7 @@ This page list a collection of [rss feeds from other dev]({{< relref "reads.md#o
 ## Other Dev RSS's
 Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is updated automatically everyday with github workflows
 
+- [Graphics Programming weekly - Issue 468 - December 20th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-468/) -- https://www.jendrikillner.com/
 - [Blender LineArt optimizations](https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/) -- https://aras-p.info/
 - [Graphics Programming weekly - Issue 467 - December 13th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-467/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 466 - December 6th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466/) -- https://www.jendrikillner.com/
