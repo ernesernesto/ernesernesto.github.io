@@ -9,6 +9,7 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 
 - [Graphics Programming weekly - Issue 468 - December 20th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-468/) -- https://www.jendrikillner.com/
 - [Hexed](https://blog.yiningkarlli.com/2026/12/hexed.html) -- https://blog.yiningkarlli.com/
+- [Blender LineArt optimizations](https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/) -- https://aras-p.info/
 - [Graphics Programming weekly - Issue 467 - December 13th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-467/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 466 - December 6th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 465 - November 30th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-465/) -- https://www.jendrikillner.com/
@@ -20,6 +21,7 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 - [Hopfield & BAM – Neural Networks You Can Train and Use on Pen and Paper with Integers](https://blog.demofox.org/2026/11/12/hopfield-bam-neural-networks-you-can-train-and-use-on-pen-and-paper-with-integers/) -- https://blog.demofox.org
 - [How Clone-Proof Is Your Game? 4 Signs to Check](https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/?utm_source=rss&utm_medium=rss&utm_campaign=how-clone-proof-is-your-game-4-signs-to-check) -- https://howtomarketagame.com
 - [Graphics Programming weekly - Issue 462 - November 8th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-462/) -- https://www.jendrikillner.com/
+- [Rise of the Product Engineer](https://codecapsule.com/2026/11/07/rise-of-the-product-engineer/) -- https://codecapsule.com
 - [Compact C++ Maths APIs without copy-paste](https://donw.io/post/compact-cpp-maths-api/) -- https://donw.io/
 - [Test/verification technique effectiveness with Astra](https://danluu.com/astra-testing/) -- https://danluu.com/atom/index.xml
 - [Graphics Programming weekly - Issue 461 - November 1st, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-461/) -- https://www.jendrikillner.com/
@@ -36,7 +38,10 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 - [Graphics Programming weekly - Issue 458 - October 11th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-458/) -- https://www.jendrikillner.com/
 - [Why The AI Determinism Argument Annoys Me](https://blog.demofox.org/2026/10/07/why-the-ai-determinism-argument-annoys-me/) -- https://blog.demofox.org
 - [A Spatio-Temporal Acceleration Framework for Order-Independent Transparency](https://www.tobias-franke.eu/publications/tsopouridis26stafoit/index.html) -- https://www.tobias-franke.eu/
+- [Unroll a loop, make shader 10x faster](https://aras-p.info/blog/2026/10/05/Unroll-a-loop-make-shader-10x-faster/) -- https://aras-p.info/
+- [What I Learned Building an AI Software Factory](https://codecapsule.com/2026/10/04/what-i-learned-building-an-ai-software-factory/) -- https://codecapsule.com
 - [The Double Headed Stack Allocator](https://blog.demofox.org/2026/10/03/the-double-headed-stack-allocator/) -- https://blog.demofox.org
+- [Fast blur with animated radius](https://aras-p.info/blog/2026/10/01/Fast-blur-with-animated-radius/) -- https://aras-p.info/
 
 ## Talks
 Curation of talks that I've collected for years which I found useful and worth to watch in no particular order. 
