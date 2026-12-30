@@ -7,6 +7,7 @@ This page list a collection of [rss feeds from other dev]({{< relref "reads.md#o
 ## Other Dev RSS's
 Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is updated automatically everyday with github workflows
 
+- [Beating Super Mario Bros. in Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/) -- https://0fps.net
 - [Graphics Programming weekly - Issue 468 - December 20th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-468/) -- https://www.jendrikillner.com/
 - [Hexed](https://blog.yiningkarlli.com/2026/12/hexed.html) -- https://blog.yiningkarlli.com/
 - [Blender LineArt optimizations](https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/) -- https://aras-p.info/
@@ -41,7 +42,6 @@ Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is up
 - [Unroll a loop, make shader 10x faster](https://aras-p.info/blog/2026/10/05/Unroll-a-loop-make-shader-10x-faster/) -- https://aras-p.info/
 - [What I Learned Building an AI Software Factory](https://codecapsule.com/2026/10/04/what-i-learned-building-an-ai-software-factory/) -- https://codecapsule.com
 - [The Double Headed Stack Allocator](https://blog.demofox.org/2026/10/03/the-double-headed-stack-allocator/) -- https://blog.demofox.org
-- [Fast blur with animated radius](https://aras-p.info/blog/2026/10/01/Fast-blur-with-animated-radius/) -- https://aras-p.info/
 
 ## Talks
 Curation of talks that I've collected for years which I found useful and worth to watch in no particular order. 
