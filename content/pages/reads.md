@@ -8,6 +8,7 @@ This page list a collection of [rss feeds from other dev]({{< relref "reads.md#o
 Collection of good reads (a.k.a Dirt Cheap Poor Man's RSS Feed), this list is updated automatically everyday with github workflows
 
 - [Beating Super Mario Bros. in Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/) -- https://0fps.net
+- [Graphics Programming weekly - Issue 469 - December 27th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-469/) -- https://www.jendrikillner.com/
 - [Graphics Programming weekly - Issue 468 - December 20th, 2026](https://www.jendrikillner.com/post/graphics-programming-weekly-issue-468/) -- https://www.jendrikillner.com/
 - [Hexed](https://blog.yiningkarlli.com/2026/12/hexed.html) -- https://blog.yiningkarlli.com/
 - [Blender LineArt optimizations](https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/) -- https://aras-p.info/
